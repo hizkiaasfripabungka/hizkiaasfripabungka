@@ -48,7 +48,7 @@ A personal website developed to showcase my background, skills, experiences, cer
 ### 2. BMI Calculator Website
 A web-based Body Mass Index (BMI) calculator developed as my final school project. The website was designed to calculate BMI based on user input and display the corresponding BMI category. This project was developed using PHP, JavaScript, and Bootstrap, and was presented as part of my final school assessment.
 
-🔗 [Live Website](https://bmi-hizkia.rf.gd)
+🔗 [Live Website](https://bmi-hizkia.rf.gd) | [Source Code](https://github.com/hizkiaasfripabungka/bmi-calculator)
 
 ---
 
