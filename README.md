@@ -5,9 +5,9 @@ I'm an Information Systems student at **Institut Teknologi Kalimantan (ITK)**.
 I'm interested in exploring technology, particularly in web development, information technology, and computer networking. I enjoy learning new things and building projects to improve my technical skills.
 
 ## Education
-- **Institut Teknologi Kalimantan (ITK)**
+**Institut Teknologi Kalimantan (ITK)**
  - Information Systems *(Current Student)*
-- **SMK Negeri 1 Satui**
+**SMK Negeri 1 Satui**
  -  Computer and Network Engineering (TKJ) *(Graduate)*
 
 ## Experience
