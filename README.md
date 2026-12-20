@@ -7,6 +7,7 @@ I'm interested in exploring technology, particularly in web development, informa
 ## Education
 **Institut Teknologi Kalimantan (ITK)**
  - Information Systems *(Current Student)*
+
 **SMK Negeri 1 Satui**
  -  Computer and Network Engineering (TKJ) *(Graduate)*
 
