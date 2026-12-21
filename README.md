@@ -56,6 +56,6 @@ A web-based Body Mass Index (BMI) calculator developed as my final school projec
 
 - **Portfolio:** [My Personal Website](https://hizkiaasfripabungka.rf.gd/)
 - **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/hizkiaasfripabungka/)
-- **GitHub:** [@hizkiaasfrpabungka](https://github.com/hizkiaasfripabungka)
+- **GitHub:** [@hizkiaasfripabungka](https://github.com/hizkiaasfripabungka)
 
 ---
